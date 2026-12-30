@@ -41,7 +41,7 @@ return {
       window = {
         completion = {
           border = border("CmpMenuBorder"),
-          winhighlight = "Normal:CmpMenu,CursorLine:CmpMenuSel,Search:None",
+          winhighlight = "Normal:Pmenu,FloatBorder:Pmenu,CursorLine:PmenuSel,Search:None",
         },
         documentation = {
           border = border("CmpDocBorder"),
